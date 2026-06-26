@@ -1,0 +1,235 @@
+:host {
+  display: inline-flex;
+}
+
+button {
+  display: inline-flex;
+  align-items: center; 
+  justify-content: center;
+  gap: 8px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  border: 1px solid transparent;
+  outline: none;
+  font-family: inherit;
+  user-select: none;
+  vertical-align: middle;
+}
+
+/* SIZES */
+.small {
+  padding: 0 14px;
+  font-size: 12px;
+  height: 32px;
+}
+
+.small .icon {
+  font-size: 12px;
+}
+
+.medium {
+  padding: 0 20px;
+  font-size: 14px;
+  height: 40px;
+}
+
+.medium .icon {
+  font-size: 14px;
+}
+
+.large {
+  padding: 0 26px;
+  font-size: 16px;
+  height: 48px;
+}
+
+.large .icon {
+  font-size: 16px;
+}
+
+/* Fixed widths for all buttons to ensure uniform blocks matching the Figma spec */
+button.small {
+  width: 100px;
+}
+
+button.medium {
+  width: 115px;
+}
+
+button.large {
+  width: 140px;
+}
+
+/* =========================================
+   CONTAINED VARIANT (solid background)
+   ========================================= */
+button.contained.primary {
+  background-color: #0292BF;
+  color: #ffffff;
+}
+
+button.contained.primary:hover:not(:disabled):not(.disabled) {
+  background-color: #006fa8;
+}
+
+button.contained.success {
+  background-color: #31c70f;
+  color: #1C6C24;
+}
+
+button.contained.success:hover:not(:disabled):not(.disabled) {
+  background-color: #279d0c;
+}
+
+button.contained.error {
+  background-color: #ff4d4d;
+  color: #ffffff;
+}
+
+button.contained.error:hover:not(:disabled):not(.disabled) {
+  background-color: #e04343;
+}
+
+button.contained.secondary {
+  background-color: #7c3aed;
+  color: #ffffff;
+}
+
+button.contained.secondary:hover:not(:disabled):not(.disabled) {
+  background-color: #6d28d9;
+}
+
+/* =========================================
+   OUTLINED VARIANT (bordered, transparent bg)
+   ========================================= */
+button.outlined {
+  background-color: transparent;
+}
+
+button.outlined.primary {
+  color: #0292BF;
+  border-color: #0292BF;
+}
+
+button.outlined.primary:hover:not(:disabled):not(.disabled) {
+  background-color: #eef7fb;
+}
+
+button.outlined.success {
+  color: #2BC912;
+  border-color: #2BC912;
+}
+
+button.outlined.success:hover:not(:disabled):not(.disabled) {
+  background-color: #f1fbf0;
+}
+
+button.outlined.error {
+  color: #DE5151;
+  border-color: #DE5151;
+}
+
+button.outlined.error:hover:not(:disabled):not(.disabled) {
+  background-color: #fff5f5;
+}
+
+button.outlined.secondary {
+  color: #7c3aed;
+  border-color: #7c3aed;
+}
+
+button.outlined.secondary:hover:not(:disabled):not(.disabled) {
+  background-color: #f5f3ff;
+}
+
+/* =========================================
+   TEXT VARIANT (no border, transparent bg)
+   ========================================= */
+button.text {
+  background-color: transparent;
+  border-color: transparent;
+  padding-left: 12px !important;
+  padding-right: 12px !important;
+}
+
+button.text.primary {
+  color: #0292BF;
+}
+
+button.text.primary:hover:not(:disabled):not(.disabled) {
+  background-color: #0292BF1A; /* 10% opacity of primary color */
+}
+
+button.text.success {
+  color: #31c70f;
+}
+
+button.text.success:hover:not(:disabled):not(.disabled) {
+  background-color: #f1fbf0;
+}
+
+button.text.error {
+  color: #ff4d4d;
+}
+
+button.text.error:hover:not(:disabled):not(.disabled) {
+  background-color: #fff5f5;
+}
+
+button.text.secondary {
+  color: #8740E2;
+}
+
+button.text.secondary:hover:not(:disabled):not(.disabled) {
+  background-color: #8740E21A; /* 10% opacity of secondary color */
+}
+
+/* =========================================
+   DISABLED STATES
+   ========================================= */
+button:disabled,
+button.disabled {
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+button.contained:disabled,
+button.contained.disabled {
+  background-color: #cccccc !important;
+  color: #757575 !important;
+  border-color: transparent !important;
+}
+
+button.outlined:disabled,
+button.outlined.disabled {
+  background-color: transparent !important;
+  color: #757575 !important;
+  border-color: #B7B7B7 !important;
+}
+
+button.text:disabled,
+button.text.disabled {
+  background-color: transparent !important;
+  color: #757575 !important;
+  border-color: transparent !important;
+}
+
+/* =========================================
+   ICON STYLES
+   ========================================= */
+.icon {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.unicode-icon {
+  transform: translateY(-0.5px);
+}
+
+.btn-text {
+  line-height: 1;
+}

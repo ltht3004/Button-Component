@@ -1,0 +1,16 @@
+<button
+  [type]="type"
+  [disabled]="disabled"
+  [ngClass]="[variant, color, size, disabled ? 'disabled' : '']"
+  (click)="buttonClick.emit()"
+>
+  @if (startIcon) {
+    <span [ngClass]="isMaterialIcon(startIcon) ? 'material-icons icon' : 'icon unicode-icon'">{{startIcon}}</span>
+  }
+
+  <span class="btn-text">{{ text }}</span>
+
+  @if (endIcon) {
+    <span [ngClass]="isMaterialIcon(endIcon) ? 'material-icons icon' : 'icon unicode-icon'">{{ endIcon }}</span>
+  }
+</button>

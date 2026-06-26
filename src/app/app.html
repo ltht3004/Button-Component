@@ -1,0 +1,53 @@
+<div class="canvas-card">
+  <h1 class="canvas-title">Button</h1>
+  
+  <div class="buttons-grid">
+    <!-- Row 1: contained / outlined / text / text hover -->
+    <app-button text="CONTAINED" variant="contained" (buttonClick)="onButtonClick()"></app-button>
+    <app-button text="OUTLINED" variant="outlined" (buttonClick)="onButtonClick()"></app-button>
+    <app-button text="TEXT" variant="text" (buttonClick)="onButtonClick()"></app-button>
+    <app-button text="TEXT" variant="text" class="force-hover" (buttonClick)="onButtonClick()"></app-button>
+
+    <!-- Row 2: disabled contained / outlined / text -->
+    <app-button text="CONTAINED" variant="contained" [disabled]="true" (buttonClick)="onButtonClick()"></app-button>
+    <app-button text="OUTLINED" variant="outlined" [disabled]="true" (buttonClick)="onButtonClick()"></app-button>
+    <app-button text="TEXT" variant="text" [disabled]="true" (buttonClick)="onButtonClick()"></app-button>
+    <div class="empty-cell"></div>
+
+    <!-- Row 3: success contained / error outlined / secondary text / secondary text hover -->
+    <app-button text="SUCCESS" variant="contained" color="success" (buttonClick)="onButtonClick()"></app-button>
+    <app-button text="ERROR" variant="outlined" color="error" (buttonClick)="onButtonClick()"></app-button>
+    <app-button text="SECONDARY" variant="text" color="secondary" (buttonClick)="onButtonClick()"></app-button>
+    <app-button text="SECONDARY" variant="text" color="secondary" class="force-hover" (buttonClick)="onButtonClick()"></app-button>
+
+    <!-- Row 4: medium contained / outlined / text -->
+    <app-button text="CONTAINED" variant="contained" size="medium" (buttonClick)="onButtonClick()"></app-button>
+    <app-button text="OUTLINED" variant="outlined" size="medium" (buttonClick)="onButtonClick()"></app-button>
+    <app-button text="TEXT" variant="text" size="medium" (buttonClick)="onButtonClick()"></app-button>
+    <div class="empty-cell"></div>
+
+    <!-- Row 5: small contained / outlined / text -->
+    <app-button text="CONTAINED" variant="contained" size="small" (buttonClick)="onButtonClick()"></app-button>
+    <app-button text="OUTLINED" variant="outlined" size="small" (buttonClick)="onButtonClick()"></app-button>
+    <app-button text="TEXT" variant="text" size="small" (buttonClick)="onButtonClick()"></app-button>
+    <div class="empty-cell"></div>
+
+    <!-- Row 6: large contained / outlined / text -->
+    <app-button text="CONTAINED" variant="contained" size="large" (buttonClick)="onButtonClick()"></app-button>
+    <app-button text="OUTLINED" variant="outlined" size="large" (buttonClick)="onButtonClick()"></app-button>
+    <app-button text="TEXT" variant="text" size="large" (buttonClick)="onButtonClick()"></app-button>
+    <div class="empty-cell"></div>
+
+    <!-- Row 7: startIcon contained / outlined -->
+    <app-button text="FILTER" variant="contained" startIcon="filter_alt" (buttonClick)="onButtonClick()"></app-button>
+    <app-button text="FILTER" variant="outlined" startIcon="filter_alt" (buttonClick)="onButtonClick()"></app-button>
+    <div class="empty-cell"></div>
+    <div class="empty-cell"></div>
+
+    <!-- Row 8: endIcon contained / outlined -->
+    <app-button text="SEND" variant="contained" endIcon="➤" (buttonClick)="onButtonClick()"></app-button>
+    <app-button text="SEND" variant="outlined" endIcon="➤" (buttonClick)="onButtonClick()"></app-button>
+    <div class="empty-cell"></div>
+    <div class="empty-cell"></div>
+  </div>
+</div>
